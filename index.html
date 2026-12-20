@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0f0d">
+  <meta name="description" content="Santhosh — Computer Science student interested in software, systems, mathematics and engineering.">
+  <title>Santhosh — Computer Science Student & Developer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Santhosh home">
+        <span class="brand-mark">&gt;_</span>
+        <span>santhosh<span class="muted">.dev</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">about</a>
+        <a href="#projects">projects</a>
+        <a href="#skills">skills</a>
+        <a href="#education">education</a>
+        <a href="#contact">contact</a>
+      </nav>
+
+      <span class="header-status"><span class="status-dot"></span> building & learning</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="prompt-symbol">$</span> whoami</p>
+          <p class="hero-kicker">COMPUTER SCIENCE STUDENT · DEVELOPER</p>
+          <h1>Hi, I'm <span class="accent">Santhosh.</span></h1>
+          <p class="hero-intro">
+            I like understanding how things work — from software and computer systems
+            to mathematics, physics and engineering.
+          </p>
+          <p class="hero-detail">
+            Currently studying Integrated M.Tech in Computer Science at IIIT Bangalore
+            and learning by building projects.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↘</span></a>
+            <button class="button button-secondary" id="print-resume" type="button">Print / save resume</button>
+          </div>
+
+          <div class="hero-meta" aria-label="Areas of interest">
+            <span>backend development</span>
+            <span>systems</span>
+            <span>problem solving</span>
+          </div>
+        </div>
+
+        <figure class="portrait-window">
+          <div class="window-titlebar">
+            <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span>assets / portrait.txt</span>
+            <span class="window-language">TXT</span>
+          </div>
+          <div class="portrait-stage">
+            <pre id="portrait" class="portrait-art" aria-label="ASCII portrait of Santhosh">Loading portrait...</pre>
+          </div>
+          <figcaption><span class="status-dot"></span> locally generated · plain text</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-border" id="about">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">01 / about</p>
+          <h2>A little about me<span class="accent">.</span></h2>
+        </div>
+        <div class="section-content">
+          <p class="lead">
+            I'm a computer science student who enjoys going beyond making something work
+            and understanding <em>why</em> it works.
+          </p>
+          <p>
+            I have been spending time learning programming, backend development and databases.
+            I also enjoy exploring ideas in physics, mathematics, AI and engineering.
+            I learn best by experimenting, building small things and improving them along the way.
+          </p>
+          <div class="principles-grid">
+            <article class="principle-card">
+              <span class="card-index">01</span>
+              <h3>Learn by building</h3>
+              <p>Turn concepts into working programs and test what I understand.</p>
+            </article>
+            <article class="principle-card">
+              <span class="card-index">02</span>
+              <h3>Understand fundamentals</h3>
+              <p>Stay curious about the ideas and systems beneath the interface.</p>
+            </article>
+            <article class="principle-card">
+              <span class="card-index">03</span>
+              <h3>Keep improving</h3>
+              <p>Review, debug, simplify and learn from each iteration.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="projects">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">02 / selected work</p>
+          <h2>Things I'm building<span class="accent">.</span></h2>
+        </div>
+        <div class="section-content">
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="project-type">TEAM PROJECT · IN PROGRESS</span>
+              <span class="project-number">PROJECT_001</span>
+            </div>
+            <h3>HotelOS</h3>
+            <p class="project-summary">
+              A hotel booking and reservation management system focused on room availability,
+              reservations and booking workflows.
+            </p>
+            <p class="project-detail">
+              Working on the backend: data modelling, authentication, database operations
+              and API endpoints.
+            </p>
+            <div class="tag-list" aria-label="Technologies used">
+              <span>Python</span><span>FastAPI</span><span>SQLite</span><span>Argon2</span><span>Git</span>
+            </div>
+            <p class="project-note"><span class="prompt-symbol">&gt;</span> More projects will be added as I finish and document them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="skills">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">03 / toolkit</p>
+          <h2>What I work with<span class="accent">.</span></h2>
+        </div>
+        <div class="section-content skills-layout">
+          <div class="skill-group">
+            <h3><span class="group-marker">01</span> Languages</h3>
+            <div class="tag-list"><span>Python</span><span>C</span><span>SQL</span></div>
+          </div>
+          <div class="skill-group">
+            <h3><span class="group-marker">02</span> Backend & data</h3>
+            <div class="tag-list"><span>FastAPI</span><span>Pydantic</span><span>SQLite</span><span>Argon2</span></div>
+          </div>
+          <div class="skill-group">
+            <h3><span class="group-marker">03</span> Tools & environment</h3>
+            <div class="tag-list"><span>Linux</span><span>Git</span><span>Neovim</span></div>
+          </div>
+          <div class="skill-group">
+            <h3><span class="group-marker">04</span> Currently learning</h3>
+            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Frontend development</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="education">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">04 / education</p>
+          <h2>Where I study<span class="accent">.</span></h2>
+        </div>
+        <div class="section-content">
+          <article class="education-card">
+            <div class="education-marker" aria-hidden="true">//</div>
+            <div>
+              <p class="education-period">UNDERGRADUATE · INTEGRATED PROGRAMME</p>
+              <h3>International Institute of Information Technology Bangalore</h3>
+              <p class="education-degree">Integrated M.Tech · Computer Science</p>
+              <p class="education-detail">Coursework includes programming, linear algebra, calculus and digital design.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="terminal-section">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">05 / interactive</p>
+          <h2>Try the terminal<span class="accent">.</span></h2>
+          <p class="section-hint">A tiny command prompt. Type <code>help</code> to see what it can do.</p>
+        </div>
+        <div class="section-content">
+          <div class="terminal-window">
+            <div class="window-titlebar">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span>guest@santhosh: ~</span>
+              <span class="window-language">SHELL</span>
+            </div>
+            <div class="terminal-body">
+              <div id="terminal-output" class="terminal-output" aria-live="polite">
+                <p class="terminal-muted">Welcome. This is a small portfolio terminal.</p>
+                <p class="terminal-muted">Type <span class="terminal-command">help</span> and press Enter.</p>
+              </div>
+              <form id="terminal-form" class="terminal-form" autocomplete="off">
+                <label for="terminal-input"><span class="prompt-symbol">guest@santhosh</span><span class="terminal-path">:~$</span></label>
+                <input id="terminal-input" name="command" type="text" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Enter a terminal command" placeholder="type a command...">
+              </form>
+            </div>
+          </div>
+          <p class="terminal-footnote">No real shell access — commands only navigate this portfolio.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" id="contact">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">06 / contact</p>
+          <h2>Find me online<span class="accent">.</span></h2>
+        </div>
+        <div class="section-content contact-content">
+          <p class="lead">Have a project, an interesting idea or a question? Get in touch.</p>
+          <div id="contact-links" class="contact-links">
+            <p class="contact-placeholder">Add your GitHub, LinkedIn and email details in <code>js/main.js</code>.</p>
+          </div>
+          <p class="contact-small">This site is a work in progress — just like the person behind it.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><span class="prompt-symbol">&gt;_</span> santhosh.dev</span>
+      <span>Built with HTML, CSS & JavaScript · <span id="current-year"></span></span>
+      <a href="#home">back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
